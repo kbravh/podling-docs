@@ -1,0 +1,7 @@
+name = "podling-docs"
+compatibility_date = "2026-04-02"
+
+routes = [{ pattern = "podl.ing", custom_domain = true }]
+
+[assets]
+directory = "./dist"
