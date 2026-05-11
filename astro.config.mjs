@@ -18,6 +18,7 @@ export default defineConfig({
 			sidebar: [
 				{ label: 'Home', slug: '' },
 				{ label: 'Privacy Policy', slug: 'privacy' },
+				{ label: 'Data Deletion', slug: 'data-deletion' },
 			],
 		}),
 	],

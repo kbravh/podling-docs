@@ -3,69 +3,68 @@ title: Privacy Policy
 description: Podling privacy policy
 ---
 
-**Effective Date:** April 2, 2026
+**Effective Date:** May 11, 2026
 
-Podling is a mobile app for listening to audiobooks and podcasts from your self-hosted AudioBookShelf (ABS) server. This policy explains what data Podling collects, how it's used, and who it's shared with.
+Podling is an Android app for listening to audiobooks and podcasts from your self-hosted AudioBookShelf (ABS) server. This policy covers what the app collects, where it goes, and what you can do about it.
 
-## Data You Provide
+## Data you provide
 
-When you set up Podling, you enter your AudioBookShelf server address, a display name for that server, and your ABS username and password. Your password is sent once to your server to authenticate and is not stored. Your username, server address, display name, and the auth token returned by your server are saved locally on your device so you stay logged in.
+When you set up Podling, you enter your ABS server address, a display name for that server, and your ABS username and password. Your password goes to your server once to authenticate and is not stored. Your username, server address, display name, and the auth token your server returns are saved locally on your device so you stay logged in.
 
-Podling does not have its own account system. There is no signup, no email collection, and no social login. All authentication happens directly between your device and your ABS server.
+Podling has no account system. There is no signup, no email collection, and no social login. Authentication happens directly between your device and your ABS server.
 
-## Data Collected Automatically
+## Data collected automatically
 
-**Device information.** Podling generates a random device ID (stored locally) and collects your device manufacturer, model, and Android version. This information is sent to your ABS server as part of playback session data so you can distinguish listening sessions across devices.
+**Device information.** Podling generates a random device ID, stored locally, and reads your device manufacturer, model, and Android version. This is sent to your ABS server as part of playback session data so you can tell your listening sessions apart across devices.
 
-**Playback and library data.** Podling tracks your listening progress, playback sessions, and bookmarks locally on your device and syncs them to your ABS server. Search queries stay on your device and are never sent to any external service. Downloaded audio files are stored locally and your server is not notified about what you've downloaded.
+**Playback and library data.** Your listening progress, playback sessions, and bookmarks are tracked locally and synced to your ABS server. Search queries stay on your device. Downloaded audio files are stored locally, and your server is not told what you've downloaded.
 
-**Error and performance data.** Podling uses Sentry to collect crash reports, error logs, and performance data in production builds only. This includes stack traces, device information, your IP address, and the context around errors (such as download URLs or item IDs when a download fails). Sentry does not capture screenshots or session recordings.
+**Crash reports.** If the app crashes or hits an unexpected error in a production build, a crash report is sent to a third-party error monitoring service. The report includes the stack trace, your device manufacturer, model and Android version, your IP address, and a small amount of context about what was happening (for example, the item ID involved in a failed download). No screenshots or session recordings are captured.
 
-**Analytics data.** Podling uses PostHog for product analytics in production builds only. No custom events are tracked — only PostHog's automatic capture runs, which includes basic session data and device properties. Your IP address is collected as part of standard event ingestion.
+**Anonymous usage data.** In production builds, the app sends anonymous product analytics to a third-party analytics service. This is limited to standard session data and device properties. No custom events are sent about your library, your searches, or what you listen to. Your IP address is included as part of normal event ingestion.
 
-## Third-Party Services
+Both crash reports and anonymous usage data can be turned off. See [Your choices](#your-choices) below.
 
-Podling shares data with the following third-party services:
+## Where data goes
 
-- **Your AudioBookShelf server** — Your credentials, playback progress, sessions, bookmarks, and device info are sent to the ABS server you configure. Since you self-host this server, you control that data entirely.
-- **Sentry** — Receives error reports, performance data, and device information. [Sentry's privacy policy](https://sentry.io/privacy/).
-- **PostHog** — Receives analytics events and device properties. [PostHog's privacy policy](https://posthog.com/privacy).
+- **Your AudioBookShelf server.** Your credentials, playback progress, sessions, bookmarks, and device info go to the ABS server you configure. You self-host that server, so the data on it is yours to manage.
+- **A third-party error monitoring service.** Receives crash reports and error context, when crash reports are enabled.
+- **A third-party analytics service.** Receives anonymous usage data and device properties, when analytics are enabled.
 
-Podling does not use ad networks, payment processors, social login providers, Firebase, Google Analytics, or any other third-party services that collect user data.
+Podling does not use ad networks, payment processors, social login providers, Firebase, or Google Analytics.
 
-## Data Storage and Security
+## Data storage and security
 
-All app data — your server credentials, library cache, progress, bookmarks, sessions, and downloads — is stored locally on your device in app-private storage that other apps cannot access. Synced data lives on your self-hosted ABS server under your control.
+App data — server credentials, library cache, progress, bookmarks, sessions, and downloads — lives on your device in app-private storage that other apps cannot read. Synced data lives on your ABS server under your control. Crash reports and analytics are stored on US-based infrastructure operated by the third-party services above.
 
-Data sent to Sentry is stored in Sentry's US region infrastructure. Data sent to PostHog is stored in PostHog's US infrastructure.
-
-All network communication uses HTTPS encryption in transit.
+Network traffic uses HTTPS in transit.
 
 ## Permissions
 
-Podling requests only the following Android permissions:
+Podling asks for these Android permissions and nothing else:
 
-- **Internet** — to communicate with your ABS server, Sentry, and PostHog
-- **Foreground service (media playback)** — to continue audio playback when the app is in the background
-- **Foreground service (data sync)** — to sync your progress with your server in the background
+- **Internet** — to talk to your ABS server, and to send crash reports and analytics when those are enabled
+- **Foreground service (media playback)** — to keep audio playing when the app is in the background
+- **Foreground service (data sync)** — to sync your progress in the background
 - **Notifications** — to show playback controls and sync status
 
-Podling does not request access to your camera, microphone, location, contacts, files, or any other sensitive permissions.
+No access to your camera, microphone, location, contacts, or files.
 
-## Children's Privacy
+## Children's privacy
 
-Podling does not knowingly collect personal information from children under 13. The app connects to user-managed servers, and the content available depends entirely on what is hosted on those servers. If you believe a child has provided personal information through the app, please contact us and we will take steps to remove that information.
+Podling does not knowingly collect personal information from children under 13. The app connects to user-managed servers, and what is available in the app depends on what is hosted on those servers. If you believe a child has provided personal information through the app, contact us and we will remove it.
 
-## Your Choices
+## Your choices
 
-- **Delete local data** — Uninstalling Podling removes all locally stored data including your credentials, progress, and downloads.
-- **Server data** — Data synced to your ABS server can be managed directly on your server.
-- **Analytics opt-out** — PostHog and Sentry data collection only occurs in production builds. There is currently no in-app toggle to disable analytics, but this may be added in a future release.
+- **Delete local data.** Uninstalling Podling removes everything stored locally, including credentials, progress, and downloads.
+- **Manage server data.** Data synced to your ABS server is managed on the server itself.
+- **Share anonymous usage data and crash reports.** A single toggle in the app controls both. You see it during sign-in when you first set up Podling, and you can change it any time from the Privacy section of the settings page. When it's off, no crash reports or analytics are sent.
+- **Request data deletion.** See the [data deletion page](/data-deletion) for how to request deletion of anything already collected.
 
-## Changes to This Policy
+## Changes to this policy
 
-If this policy changes, the updated version will be posted at [podl.ing/privacy](https://podl.ing/privacy) with a new effective date.
+If this policy changes, the updated version goes up at [podl.ing/privacy](https://podl.ing/privacy) with a new effective date.
 
 ## Contact
 
-If you have questions about this privacy policy, contact us at [contact@podl.ing](mailto:contact@podl.ing).
+Questions about this policy: [contact@podl.ing](mailto:contact@podl.ing). For data requests specifically: [privacy@podl.ing](mailto:privacy@podl.ing).
