@@ -17,6 +17,7 @@ export default defineConfig({
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/kbravh/podling-docs' }],
 			sidebar: [
 				{ label: 'Home', slug: '' },
+				{ label: 'Connecting to your server', slug: 'connecting' },
 				{ label: 'Privacy Policy', slug: 'privacy' },
 				{ label: 'Data Deletion', slug: 'data-deletion' },
 			],
